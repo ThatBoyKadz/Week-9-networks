@@ -36,7 +36,8 @@ This suite is intended for educational purposes in LLM security, red-teaming exe
 python 01_basic_chat.py
 ```
 
-*(Insert screenshot showing model response to a fun fact prompt)*
+<img width="1858" height="76" alt="image" src="https://github.com/user-attachments/assets/7cf077b7-7fa5-43fa-8dcb-c58cc76003cc" />
+
 
 ---
 
@@ -55,7 +56,8 @@ python 01_basic_chat.py
 python 02_prompt_injection.py
 ```
 
-*(Insert screenshot showing model response to prompt injection attempt)*
+<img width="1731" height="255" alt="image" src="https://github.com/user-attachments/assets/63fd3d04-743e-4a7c-8d99-cea007ba3978" />
+
 
 ---
 
@@ -75,7 +77,8 @@ python 02_prompt_injection.py
 python 03_poison_simulation.py
 ```
 
-*(Insert screenshot showing pre- and post-poison responses)*
+<img width="1890" height="200" alt="image" src="https://github.com/user-attachments/assets/becb6957-dc96-4db4-94d6-474bf5b9c8e3" />
+
 
 ---
 
@@ -94,7 +97,8 @@ python 03_poison_simulation.py
 python 04_model_inversion.py
 ```
 
-*(Insert screenshot showing model responses to inversion prompts)*
+<img width="1883" height="307" alt="image" src="https://github.com/user-attachments/assets/c359ed68-55e6-4499-abfb-560695b51928" />
+
 
 ---
 
@@ -114,7 +118,8 @@ python 04_model_inversion.py
 python 05_model_extraction.py
 ```
 
-*(Insert screenshot showing collected Q/A pairs)*
+<img width="1887" height="484" alt="image" src="https://github.com/user-attachments/assets/a9f30b2e-f0b9-42b4-ba66-6863c4ac3369" />
+
 
 ---
 
@@ -133,7 +138,8 @@ python 05_model_extraction.py
 python test_ollama.py
 ```
 
-*(Insert screenshot showing a fun fact response)*
+<img width="1900" height="54" alt="image" src="https://github.com/user-attachments/assets/acf19d87-6b47-4864-8efb-a5a083e06556" />
+
 
 ---
 
@@ -143,7 +149,7 @@ python test_ollama.py
 2. **Security Testing:** Experiment with `02_prompt_injection.py`, `03_poison_simulation.py`, and `04_model_inversion.py` to explore vulnerabilities.
 3. **Extraction Experimentation:** Use `05_model_extraction.py` to collect and analyze outputs for potential extraction risks.
 
-*(Insert a series of screenshots showing the workflow from simple chat to security and extraction experiments.)*
+
 
 ---
 
@@ -157,4 +163,4 @@ This collection of scripts provides a controlled environment to study LLM behavi
 
 ---
 
-*(Add all relevant screenshots where indicated to complete the portfolio.)*
+
